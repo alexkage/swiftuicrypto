@@ -103,30 +103,15 @@ struct Welcome {
     let links: Links?
 }
 
-// MARK: - Description
 struct Description {
     let en: String?
 }
 
-// MARK: - Links
 struct Links {
     let homepage: [String]?
-    let whitepaper: String?
-    let blockchainSite, officialForumURL: [String]?
-    let chatURL, announcementURL: [Any?]?
-    let snapshotURL: NSNull?
-    let twitterScreenName, facebookUsername: String?
-    let bitcointalkThreadIdentifier: NSNull?
-    let telegramChannelIdentifier: String?
     let subredditURL: String?
-    let reposURL: ReposURL?
 }
 
-// MARK: - ReposURL
-struct ReposURL {
-    let github: [String]?
-    let bitbucket: [Any?]?
-}
 
 
 

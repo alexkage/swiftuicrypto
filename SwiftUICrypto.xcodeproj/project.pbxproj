@@ -15,11 +15,11 @@
 		A5A2B3012ACCC52B0031270F /* HomeStatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5A2B3002ACCC52B0031270F /* HomeStatView.swift */; };
 		A5A2B3052AD0B0720031270F /* MarketDataModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5A2B3042AD0B0720031270F /* MarketDataModel.swift */; };
 		A5A2B3072AD0B75C0031270F /* MarketDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5A2B3062AD0B75C0031270F /* MarketDataService.swift */; };
+		A5A6F13A2F4F6213001F8EE3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A5A6F1392F4F61E6001F8EE3 /* Assets.xcassets */; };
 		A5AD08E82AB110A5004832BF /* UIApplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5AD08E72AB110A5004832BF /* UIApplication.swift */; };
 		A5AE55BC2A2E7B1F00165104 /* SwiftUICryptoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5AE55BB2A2E7B1F00165104 /* SwiftUICryptoApp.swift */; };
 		A5AE55BE2A2E7B1F00165104 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5AE55BD2A2E7B1F00165104 /* ContentView.swift */; };
 		A5AE55C32A2E7B2200165104 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A5AE55C22A2E7B2200165104 /* Preview Assets.xcassets */; };
-		A5AE55CA2A2E7D8600165104 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A5AE55C92A2E7D8600165104 /* Assets.xcassets */; };
 		A5AE55CD2A2E81D300165104 /* Color.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5AE55CC2A2E81D300165104 /* Color.swift */; };
 		A5AE55D32A2E918B00165104 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5AE55D22A2E918B00165104 /* HomeView.swift */; };
 		A5AE55D72A2E94BD00165104 /* CircleButtonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5AE55D62A2E94BD00165104 /* CircleButtonView.swift */; };
@@ -52,12 +52,12 @@
 		A5A2B3002ACCC52B0031270F /* HomeStatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeStatView.swift; sourceTree = "<group>"; };
 		A5A2B3042AD0B0720031270F /* MarketDataModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MarketDataModel.swift; sourceTree = "<group>"; };
 		A5A2B3062AD0B75C0031270F /* MarketDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketDataService.swift; sourceTree = "<group>"; };
+		A5A6F1392F4F61E6001F8EE3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A5AD08E72AB110A5004832BF /* UIApplication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIApplication.swift; sourceTree = "<group>"; };
 		A5AE55B82A2E7B1F00165104 /* SwiftUICrypto.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwiftUICrypto.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A5AE55BB2A2E7B1F00165104 /* SwiftUICryptoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftUICryptoApp.swift; sourceTree = "<group>"; };
 		A5AE55BD2A2E7B1F00165104 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		A5AE55C22A2E7B2200165104 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
-		A5AE55C92A2E7D8600165104 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = ../../CryptoResources/Assets.xcassets; sourceTree = "<group>"; };
 		A5AE55CC2A2E81D300165104 /* Color.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Color.swift; sourceTree = "<group>"; };
 		A5AE55D22A2E918B00165104 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		A5AE55D62A2E94BD00165104 /* CircleButtonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleButtonView.swift; sourceTree = "<group>"; };
@@ -118,7 +118,7 @@
 				A5AE55CB2A2E81C100165104 /* Extensions */,
 				A5AE55BB2A2E7B1F00165104 /* SwiftUICryptoApp.swift */,
 				A5AE55BD2A2E7B1F00165104 /* ContentView.swift */,
-				A5AE55C92A2E7D8600165104 /* Assets.xcassets */,
+				A5A6F1392F4F61E6001F8EE3 /* Assets.xcassets */,
 				A5AE55C12A2E7B2200165104 /* Preview Content */,
 			);
 			path = SwiftUICrypto;
@@ -327,8 +327,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A5A6F13A2F4F6213001F8EE3 /* Assets.xcassets in Resources */,
 				A5AE55C32A2E7B2200165104 /* Preview Assets.xcassets in Resources */,
-				A5AE55CA2A2E7D8600165104 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
